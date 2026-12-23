@@ -1,0 +1,7 @@
+channel,first_pct,last_pct,linear_pct,truth_pct
+social,22.8,21.7,22.1,25.1
+paid_search,17.2,17.9,17.3,24.3
+email,14.9,15.0,15.1,24.2
+organic_search,18.1,19.2,18.9,17.8
+display,16.6,15.8,16.2,8.6
+direct,10.4,10.3,10.4,0.0

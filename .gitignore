@@ -1,0 +1,5 @@
+.venv/
+data/*.duckdb
+data/ga4_sessions.csv
+__pycache__/
+.pytest_cache/

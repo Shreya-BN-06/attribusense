@@ -1,0 +1,7 @@
+channel,effect,cost_per_touch
+paid_search,0.3,1.5
+organic_search,0.2,0.0
+social,0.25,0.8
+email,0.35,0.1
+display,0.1,0.3
+direct,0.0,0.0
