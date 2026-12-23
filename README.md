@@ -2,7 +2,7 @@
 
 AttribuSense compares five ways of dividing credit for conversions among marketing channels, scoring them against a simulation where the true channel effects are known and examining how they behave on real Google Analytics data. Attribution is hard because journeys only show which channels a customer saw, not which ones changed their decision, so credit often goes to channels that merely appear alongside a purchase.
 
-**Live app:** [add the link after deployment]
+**Live app:** https://attribusense.streamlit.app/
 
 ![Mean absolute error by attribution method](docs/error_by_method.png)
 
